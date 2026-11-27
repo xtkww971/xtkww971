@@ -78,4 +78,4 @@ Contact <br>
 - Feature : A microservice-based CTF challenge core platform designed to handle problem serving, flag verification, and real-time score calculation independently from the main community service.
 - Role : [Backend Engineer,  Infrastructure Engineer]
 - Tech : [Go ,AWS , Docker, Redis]
-- Date : `2026.07` ~ 
+- Date : `2026.07` ~ `2026.12`
